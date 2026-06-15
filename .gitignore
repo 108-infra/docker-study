@@ -1,0 +1,3 @@
+# Dockerの一時ファイル
+.dockerignore
+*.log
